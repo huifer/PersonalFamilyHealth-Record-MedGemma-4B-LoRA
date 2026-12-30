@@ -160,3 +160,7 @@ Zenodo 存档 DOI：**[10.5281/zenodo.25792182](https://doi.org/10.5281/zenodo.2
 ## GGUF 版本
 
 合并+量化 **Q4_K_M GGUF**（2.38 GB，纯文本）：[huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF](https://huggingface.co/huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF)，含 Ollama Modelfile。
+
+## 浏览器内 Demo
+
+Q3_K_S GGUF 在浏览器内直接运行（WebAssembly，数据不出设备）：[personalfamilyhealth-browser-demo Space](https://huggingface.co/spaces/huifer/personalfamilyhealth-browser-demo)

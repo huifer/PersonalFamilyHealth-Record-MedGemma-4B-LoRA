@@ -189,3 +189,7 @@ Archived on Zenodo: **[10.5281/zenodo.25792182](https://doi.org/10.5281/zenodo.2
 ## GGUF (llama.cpp / Ollama)
 
 Merged + quantized **Q4_K_M GGUF** (2.38 GB, text-only): [huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF](https://huggingface.co/huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF) — includes an Ollama Modelfile and provenance notes.
+
+## 🖥️ In-browser demo
+
+Runs the Q3_K_S GGUF **entirely in your browser** (WebAssembly, nothing uploaded): [personalfamilyhealth-browser-demo Space](https://huggingface.co/spaces/huifer/personalfamilyhealth-browser-demo)
