@@ -181,3 +181,7 @@ sets. Every normalized output is verified to pass the deterministic guard.
 - **Weights (this release):** Hugging Face — https://huggingface.co/huifer/PersonalFamilyHealth-Record-MedGemma-4B-LoRA
 - **Kaggle Models:** https://www.kaggle.com/models/ferhui/personalfamilyhealth-record-medgemma-4b-lora/PyTorch/v1
 - **Interactive demo notebook:** `personalfamilyhealth-demo.ipynb` (Google Colab / Kaggle compatible)
+
+## DOI
+
+Archived on Zenodo: **[10.5281/zenodo.25792182](https://doi.org/10.5281/zenodo.25792182)**

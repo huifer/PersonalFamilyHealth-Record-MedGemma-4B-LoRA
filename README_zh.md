@@ -152,3 +152,7 @@ WellAlly 个人家庭医疗档案开源项目中。
   year   = {2026}
 }
 ```
+
+## DOI
+
+Zenodo 存档 DOI：**[10.5281/zenodo.25792182](https://doi.org/10.5281/zenodo.25792182)**
