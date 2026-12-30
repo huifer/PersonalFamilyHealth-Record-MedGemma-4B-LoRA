@@ -156,3 +156,7 @@ WellAlly 个人家庭医疗档案开源项目中。
 ## DOI
 
 Zenodo 存档 DOI：**[10.5281/zenodo.25792182](https://doi.org/10.5281/zenodo.25792182)**
+
+## GGUF 版本
+
+合并+量化 **Q4_K_M GGUF**（2.38 GB，纯文本）：[huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF](https://huggingface.co/huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF)，含 Ollama Modelfile。

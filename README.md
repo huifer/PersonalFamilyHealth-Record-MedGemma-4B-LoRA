@@ -185,3 +185,7 @@ sets. Every normalized output is verified to pass the deterministic guard.
 ## DOI
 
 Archived on Zenodo: **[10.5281/zenodo.25792182](https://doi.org/10.5281/zenodo.25792182)**
+
+## GGUF (llama.cpp / Ollama)
+
+Merged + quantized **Q4_K_M GGUF** (2.38 GB, text-only): [huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF](https://huggingface.co/huifer/PersonalFamilyHealth-4B-record-v1.1-GGUF) — includes an Ollama Modelfile and provenance notes.
